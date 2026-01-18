@@ -34,7 +34,7 @@ Increase checkout conversion rate **without increasing operational or engineerin
 - **Z-Statistic:** 5.59
 - **P-value:** 0.0018
 - **95% Confidence Interval:** [+0.6%, +2.4%]
-
+![A/B Test Results](images/results_plot.png)
 ---
 
 ## 📈 Statistical Interpretation
